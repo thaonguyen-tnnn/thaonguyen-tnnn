@@ -26,5 +26,5 @@
 
 ## Contact
 
-- Email: thaonguyen.contact@gmail.com
+- Email: dthaonguyen.contact@gmail.com
 - Location: Ho Chi Minh City, Vietnam
